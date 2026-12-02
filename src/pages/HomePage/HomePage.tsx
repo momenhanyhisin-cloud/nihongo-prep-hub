@@ -12,7 +12,7 @@ import { TEXTBOOK } from '@/data/textbook';
 import { IMAGES } from '@/assets/images';
 
 const FEATURES = [
-  { to: '/practice', icon: BookOpenCheck, title: '刷真题', jp: '問題演習', desc: '教材期末真题 42 题＋新编 N5–N1 风格练习，即时判分，罗马音＋中文逐题解析，错题自动入本。' },
+  { to: '/practice', icon: BookOpenCheck, title: '刷真题', jp: '問題演習', desc: '教材期末真题 128 题＋新编 N5–N1 风格练习，即时判分，罗马音＋中文逐题解析，错题自动入本。' },
   { to: '/listening', icon: Headphones, title: '练听力', jp: '聴解', desc: '六个生活场景会话，日语语音朗读可调语速，先听后答，逐句对照原文与罗马音。' },
   { to: '/grammar', icon: NotebookPen, title: '学语法', jp: '文法', desc: '按 N5–N1 分级的句型库：接续、中文讲解、易混辨析，例句全部四层标注。' },
   { to: '/culture', icon: Landmark, title: '知日本', jp: '文化', desc: '祭典、和食、温泉、茶道、花见、礼仪六个专题，配关键词汇表，读懂语言背后的日本。' },

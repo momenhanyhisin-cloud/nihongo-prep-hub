@@ -127,7 +127,7 @@ export default function PracticePage() {
             <h2 className="mt-4 font-serif text-xl font-bold">{tabLabel}</h2>
             <p className="mx-auto mt-2 max-w-md text-sm leading-relaxed text-muted-foreground">
               {tab === 'textbook'
-                ? '2026-10-24 与 2026-11-17 两批课程期末真题（含教师订正），共 42 题，每轮随机抽 10 题。'
+                ? '2026-10-24 与 2026-11-17 两批课程期末真题（含教师订正），共 128 题（已全量补全两批真题），每轮随机抽 10 题。'
                 : LEVEL_META[tab as Level]?.desc}
             </p>
             <p className="mt-3 text-sm text-foreground/70">
