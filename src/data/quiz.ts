@@ -1,7 +1,7 @@
 import type { IQuestion, Level } from './types';
 import tbQuiz from './textbook-quiz.json';
 
-/** 教材期末真题（42 题，来自《新时代大学日语1》课程考试，含教师订正） */
+/** 教材期末真题（128 题，2026-10-24 与 2026-11-17 两批全量补全，含教师订正） */
 export const TEXTBOOK_QUIZ = tbQuiz as unknown as IQuestion[];
 
 /** 新编 JLPT 风格练习题（非官方真题，按各级大纲考点编写） */
