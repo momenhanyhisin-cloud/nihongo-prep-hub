@@ -1,0 +1,50 @@
+@import url('https://miaoda.feishu.cn/fonts/css2?family=Shippori+Mincho:wght@500;600;700;800&family=Noto+Sans+JP:wght@400;500;700&family=Noto+Sans+SC:wght@400;500;700&display=swap');
+@import "tailwindcss";
+@import "tw-animate-css";
+@import "./tailwind-theme.css";
+@import "./typography.css";
+
+/* 和纸质感：极淡的纤维纹 + 云点 */
+.washi {
+  background-color: var(--background);
+  background-image:
+    radial-gradient(rgba(39, 75, 109, 0.035) 1px, transparent 1px),
+    radial-gradient(rgba(199, 62, 58, 0.025) 1px, transparent 1px);
+  background-size: 28px 28px, 44px 44px;
+  background-position: 0 0, 14px 22px;
+}
+
+/* 青海波（せいがいは）扇形波纹分隔带 */
+.seigaiha {
+  background-color: var(--primary);
+  background-image:
+    radial-gradient(circle at 50% 120%, transparent 34%, rgba(247, 245, 240, 0.16) 35%, rgba(247, 245, 240, 0.16) 39%, transparent 40%, transparent 46%, rgba(247, 245, 240, 0.16) 47%, rgba(247, 245, 240, 0.16) 51%, transparent 52%),
+    radial-gradient(circle at 0% 120%, transparent 34%, rgba(247, 245, 240, 0.12) 35%, rgba(247, 245, 240, 0.12) 39%, transparent 40%, transparent 46%, rgba(247, 245, 240, 0.12) 47%, rgba(247, 245, 240, 0.12) 51%, transparent 52%),
+    radial-gradient(circle at 100% 120%, transparent 34%, rgba(247, 245, 240, 0.12) 35%, rgba(247, 245, 240, 0.12) 39%, transparent 40%, transparent 46%, rgba(247, 245, 240, 0.12) 47%, rgba(247, 245, 240, 0.12) 51%, transparent 52%);
+  background-size: 56px 28px;
+}
+
+/* 朱红判子（印章）徽章 */
+.hanko {
+  font-family: var(--font-serif);
+  color: #c73e3a;
+  border: 2px solid #c73e3a;
+  border-radius: 6px;
+  box-shadow: inset 0 0 0 1px rgba(199, 62, 58, 0.25);
+  background:
+    radial-gradient(rgba(199, 62, 58, 0.06) 1px, transparent 1px);
+  background-size: 5px 5px;
+  transform: rotate(-2deg);
+}
+
+/* 日语例句竖排点缀 */
+.tategaki {
+  writing-mode: vertical-rl;
+  font-family: var(--font-serif);
+  letter-spacing: 0.35em;
+}
+
+ruby rt {
+  font-size: 0.62em;
+  color: var(--muted-foreground);
+}
