@@ -1,5 +1,7 @@
 # 言葉学堂 · N1–N5 日语备考助手
 
+[![ci](https://github.com/momenhanyhisin-cloud/nihongo-prep-hub/actions/workflows/ci.yml/badge.svg)](https://github.com/momenhanyhisin-cloud/nihongo-prep-hub/actions/workflows/ci.yml)
+
 ことば学堂 —— 从 N5 到 N1 的一站式日语备考网站：刷真题、练听力、学语法、读教材、了解日本风土人情。
 
 以《新时代大学日语1》（房颖主编，上海外语教育出版社，2021）第 3–12 课的课程资料为地基，向 JLPT 全级别延伸。
@@ -33,6 +35,8 @@ npm run build
 
 仓库自带 GitHub Actions 工作流（`.github/workflows/deploy.yml`）：推送到 `main` 后自动构建并发布到 GitHub Pages。首次使用需在仓库 **Settings → Pages → Build and deployment → Source** 选择 **GitHub Actions**。
 
+另有 `ci.yml`：每次 push 自动跑 typecheck、ESLint、构建，并对教材 JSON 数据做 sha256 完整性校验。
+
 ## 数据说明
 
 - 教材课文、单词、语法解说与 128 道真题来自课程教材与课件整理，其中 5 处课件原题有误，已按日语语法订正并在解析中标注；汉字读音题的干扰项为整理时按读音规则补配（正确读音不变），个别两可题以 ⚠️ 注明并建议以老师答案为准。
@@ -41,6 +45,7 @@ npm run build
 - 合格分数线等考试信息引自 JLPT 官方（jlpt.jp）。
 - 教材库书名、主编、ISBN 经出版社官网、国家出版发行信息平台或高校馆藏书目核验，每套系列卡片内附出处链接；未核验分册只列系列构成，不列书号。
 - 学习记录（错题本、统计）保存在浏览器 localStorage，换设备不共享。
+- 教材 JSON（`src/data/textbook-*.json`）由 CI 做 sha256 校验；修改数据后需同步重新生成 `SHA256SUMS`。
 
 ## 技术栈
 
